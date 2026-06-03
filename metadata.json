@@ -1,0 +1,6 @@
+{
+  "name": "Nigerian Court Procedure Visualization Tool",
+  "description": "An interactive, educational dashboard and stepper visualizing Nigerian Civil, Criminal, and Appeal processes in plain English and local languages with an AI-powered legal simplifier.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
